@@ -1,4 +1,4 @@
-function Header(){
+function Header({score, bestScore}){
     return (
         <>
             <div className="w-full h-24 bg-cyan-400 flex">
@@ -13,7 +13,7 @@ function Header(){
                 <div className="bg-blue-600 rounded-lg place-self-center mr-5 p-2 grid">
                     <div className="flex">
                         <h5>
-                        score :
+                        score : {score}
                         </h5>
                         <span>
                             
@@ -21,7 +21,7 @@ function Header(){
                     </div>
                     <div className="flex">
                         <h5>
-                        best score :
+                        best score : {bestScore}
                         </h5>
                         <span>
                             
