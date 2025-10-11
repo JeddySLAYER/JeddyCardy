@@ -19,9 +19,9 @@ function GameProvider({children}){
 
     const handleClick = (title) => {
         if (selected.includes(title)) {
-            if (selected.length > bestScore) {
-                setGameOver(true);
+            setGameOver(true);
 
+            if (selected.length > bestScore) {
                 setBestScore(selected.length);
                 localStorage.setItem("bestScore", selected.length);
             }
@@ -42,10 +42,12 @@ function GameProvider({children}){
         setCurrentCards(getRandomCards());
     };
 
+    const score = selected.length;
+
     return(
         <>
             <GameContext.Provider
-                value={{ score, bestScore, gameOver, currentCards, setGameOver, setBestScore, restart, handleClick, getRandomCards}}
+                value={{ score, bestScore, gameOver, currentCards, restart, handleClick, getRandomCards}}
             >
                 {children}
             </GameContext.Provider>

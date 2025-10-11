@@ -3,14 +3,14 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
 import { BrowserRouter } from "react-router-dom";
-import { GameProvider } from "./GameProvider.jsx";
+import GameProvider from "./GameProvider.jsx";
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <BrowserRouter>
-      <GameProvider>
+    <GameProvider>
+      <BrowserRouter>
         <App />
-      </GameProvider>
-    </BrowserRouter>
+      </BrowserRouter>
+    </GameProvider>
   </StrictMode>,
 )

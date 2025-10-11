@@ -1,4 +1,6 @@
 import { Routes, Route } from "react-router-dom";
+import { useContext } from "react";
+import { GameContext } from "./GameProvider.jsx";
 
 import Game from './pages/Game.jsx'
 import GameOver from './pages/GameOver.jsx'
@@ -13,13 +15,18 @@ import Footer from "./components/Footer"
 import bg from './assets/bg.jpg'
 
 function App() {
+  const { score, bestScore } = useContext(GameContext);
+
   return (
     <div className='flex flex-col min-h-screen bg-cover'
       style={{
         backgroundImage : `url(${bg})`
       }}
     >
-      <Header />
+      <Header 
+        score={score}
+        bestScore={bestScore}
+      />
       <Routes>
         <Route path="/" element={<Welcome />} />
         <Route path="/game" element={<Game />} />
