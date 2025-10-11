@@ -1,7 +1,7 @@
 function Header({score, bestScore}){
     return (
         <>
-            <div className="w-full h-24 bg-cyan-400 flex">
+            <div className="w-full h-24 flex">
                 <div className="font-serif text-4xl text-white place-self-center m-auto grid">
                     <h2>
                         memory card
@@ -10,7 +10,7 @@ function Header({score, bestScore}){
                         test your memory
                     </h2>
                 </div>
-                <div className="bg-blue-600 rounded-lg place-self-center mr-5 p-2 grid">
+                <div className="bg-cyan-400 rounded-lg place-self-center mr-5 p-2 grid">
                     <div className="flex">
                         <h5>
                         score : {score}
